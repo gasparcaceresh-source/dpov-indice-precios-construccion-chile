@@ -1,0 +1,101 @@
+# Índice de Precios de Materiales de Construcción en Chile — Datos Abiertos (`Market Radar Chile`)
+
+> **English summary:** Open regional benchmark dataset of **20 core construction materials across all 16 regions of Chile** (`320` regional records), published by **[Market Radar Chile](https://marketradar.cl/)** (**DPOV Systems SpA**, Tax ID `78.485.655-0` · D-U-N-S® `418008459`). Data is derived from daily multi-store price and stock tracking (`+580.000` SKUs, `+200` active retail chains and wholesalers, `+800` geolocated points of sale across Chile).
+
+- **Informe oficial interactivo:** [https://marketradar.cl/indice-precios-construccion-chile/](https://marketradar.cl/indice-precios-construccion-chile/)
+- **Periodo publicado:** `2026-11` *(fecha máxima de corte de datos: `2026-11-22`)*
+- **Cobertura territorial:** 16 regiones de Chile (`20` materiales estándar × `16` regiones = **`320` registros**)
+- **Archivos CSV directos:**
+  - Última edición: [`data/latest.csv`](./data/latest.csv)
+  - Edición mensual archivada: [`data/2026-11_indice_precios_construccion_chile.csv`](./data/2026-11_indice_precios_construccion_chile.csv)
+- **Licencia:** Creative Commons Attribution 4.0 International (**CC BY 4.0**)
+
+---
+
+## 1. ¿Qué es Market Radar Chile?
+
+**[Market Radar Chile](https://marketradar.cl/)** es el comparador nacional independiente de precios y disponibilidad de materiales de construcción, herramientas y ferretería en las 16 regiones de Chile, desarrollado por **[DPOV Systems SpA](https://dpovsystems.com/)**.
+
+- **Sin venta directa ni comisiones:** conecta a constructoras, maestros, instaladores SEC y ferreterías locales sin intermediar pagos ni cobrar comisiones por transacción.
+- **Alcance unificado:** monitoreo de **`+580.000 SKUs`** en **`+200 cadenas y comercios activos`** y **`+800 puntos de venta geolocalizados`** en todo Chile.
+- **Módulos principales:** Comparador Nacional (`/precios/`), Directorio GeoRadar de ferreterías locales sin sitio web (`/ferreterias/`), lectura OCR de cotizaciones y cubicación técnica asistida bajo normativa chilena (`OGUC`, `NCh`, `SEC RIC`).
+
+---
+
+## 2. Resumen Nacional — 20 Materiales Base (2026-11)
+
+Valores agregados en **CLP** a partir de las `320` filas regionales de [`data/latest.csv`](./data/latest.csv):
+
+| Material | Categoría | Mín. Nacional (c/IVA) | Prom. Nacional (c/IVA) | Mín. Neto (sin IVA) | Ref. Retail (c/IVA) | Regiones | Ficha Oficial |
+| :--- | :--- | ---: | ---: | ---: | ---: | :---: | :--- |
+| Saco Cemento Gris Tradicional 25 kg | Cementos y Hormigones | **$3.500** | $5.199 | $2.941 | $5.690 | 16/16 | [Ver ficha](https://marketradar.cl/precios/cemento-gris-25kg/) |
+| Hormigón Preparado Seco H-20 Saco 25 kg | Cementos y Hormigones | **$2.390** | $3.497 | $2.008 | $3.790 | 16/16 | [Ver ficha](https://marketradar.cl/precios/hormigon-preparado-h20-25kg/) |
+| Hormigón Preparado Seco H-30 Saco 25 kg | Cementos y Hormigones | **$3.690** | $5.247 | $3.101 | $5.380 | 16/16 | [Ver ficha](https://marketradar.cl/precios/hormigon-preparado-h30-25kg/) |
+| Barra Fierro Estriado para Construcción 8 mm 6 m | Fierros y Enfierradura | **$2.250** | $2.876 | $1.891 | $2.990 | 16/16 | [Ver ficha](https://marketradar.cl/precios/fierro-estriado-8mm-6m/) |
+| Barra Fierro Estriado para Construcción 10 mm 6 m | Fierros y Enfierradura | **$3.290** | $4.390 | $2.765 | $4.490 | 16/16 | [Ver ficha](https://marketradar.cl/precios/fierro-estriado-10mm-6m/) |
+| Fierro Estriado Construcción A630-420H 12 mm x 12 m | Fierros y Enfierradura | **$4.750** | $6.528 | $3.992 | $6.590 | 16/16 | [Ver ficha](https://marketradar.cl/precios/fierro-estriado-12mm-12m/) |
+| Perfil Cuadrado de Acero 30x30x1.5 mm 6 m | Fierros y Perfiles de Acero | **$7.771** | $9.866 | $6.530 | $11.590 | 16/16 | [Ver ficha](https://marketradar.cl/precios/perfil-cuadrado-acero-30x30x1-5mm-6m/) |
+| Perfil Cuadrado de Acero Estructural 40x40x2 mm 6 m | Fierros y Perfiles de Acero | **$11.980** | $15.339 | $10.067 | $16.290 | 16/16 | [Ver ficha](https://marketradar.cl/precios/perfil-cuadrado-acero-40x40x2mm-6m/) |
+| Perfil Cuadrado de Acero Estructural 50x50x2 mm 6 m | Fierros y Perfiles de Acero | **$14.982** | $21.309 | $12.590 | $24.290 | 16/16 | [Ver ficha](https://marketradar.cl/precios/perfil-cuadrado-acero-50x50x2mm-6m/) |
+| Tablero OSB Estructural 9.5 mm 1.22 x 2.44 m | Maderas y Tableros | **$8.690** | $11.467 | $7.303 | $14.990 | 16/16 | [Ver ficha](https://marketradar.cl/precios/tablero-osb-estructural-9-5mm-122x244m/) |
+| Tablero OSB Estructural 11.1 mm 1.22 x 2.44 m | Maderas y Tableros | **$11.050** | $18.525 | $9.286 | $35.290 | 16/16 | [Ver ficha](https://marketradar.cl/precios/tablero-osb-estructural-11-1mm-122x244m/) |
+| Tablero Terciado Estructural 15 mm 1.22 x 2.44 m | Maderas y Tableros | **$16.200** | $22.454 | $13.613 | $22.988 | 16/16 | [Ver ficha](https://marketradar.cl/precios/tablero-terciado-estructural-15mm-122x244m/) |
+| Tablero Terciado Estructural Pino 18 mm 1.22 x 2.44 m | Maderas y Tableros | **$17.650** | $25.066 | $14.832 | $25.831 | 16/16 | [Ver ficha](https://marketradar.cl/precios/terciado-estructural-pino-18mm-122x244m/) |
+| Plancha Volcanita / Yeso-Cartón ST 10 mm 1.20 x 2.40 m | Tabiquería y Aislación | **$5.190** | $8.380 | $4.361 | $12.240 | 16/16 | [Ver ficha](https://marketradar.cl/precios/volcanita-st-10mm-120x240m/) |
+| Plancha Volcanita / Yeso-Cartón ST 15 mm 1.20 x 2.40 m | Tabiquería y Aislación | **$7.990** | $11.131 | $6.714 | $13.334 | 16/16 | [Ver ficha](https://marketradar.cl/precios/volcanita-st-15mm-120x240m/) |
+| Plancha Fibrocemento Lisa 6 mm 1.20 x 2.40 m | Planchas y Tabiquería | **$11.490** | $18.460 | $9.655 | $32.990 | 16/16 | [Ver ficha](https://marketradar.cl/precios/fibrocemento-liso-6mm-120x240m/) |
+| Saco Adhesivo Cerámico Doble Acción DA 25 kg | Adhesivos y Morteros | **$7.693** | $10.945 | $6.465 | $16.690 | 16/16 | [Ver ficha](https://marketradar.cl/precios/adhesivo-ceramico-da-25kg/) |
+| Tubo PVC Sanitario Gris 110 mm x 3 m | Gasfitería y Tuberías | **$7.990** | $13.297 | $6.714 | $21.090 | 16/16 | [Ver ficha](https://marketradar.cl/precios/tubo-pvc-sanitario-110mm-3m/) |
+| Tubo PVC Conduit Eléctrico Naranjo 16 mm x 3 m | Electricidad y Protecciones | **$485** | $844 | $408 | $990 | 16/16 | [Ver ficha](https://marketradar.cl/precios/tubo-pvc-conduit-16mm-3m/) |
+| Pintura Látex Extracubriente Blanco Tineta (5 Galones) | Pinturas y Revestimientos | **$25.990** | $64.449 | $21.840 | $89.990 | 16/16 | [Ver ficha](https://marketradar.cl/precios/pintura-latex-blanco-tineta/) |
+
+> **Aviso de referencia (SERNAC / transparencia de mercado):** Los precios publicados corresponden a referencias de mercado capturadas por sucursal/región y están sujetos a verificación en tiempo real (Just-In-Time) al cotizar directamente en [marketradar.cl](https://marketradar.cl/). Este repositorio publica únicamente agregados estadísticos por material y región (no incluye nombres de comercios individuales ni SKUs propietarios).
+
+---
+
+## 3. Metodología y Diccionario de Columnas
+
+### Metodología
+1. **Normalización técnica:** cada SKU se homologa por especificación física exacta (peso en kg, espesor en mm, largo en m, volumen en galón/tineta).
+2. **Paridad tributaria explícita:** se informan precios brutos con **19% de IVA incluido (`c/IVA`)** y su equivalente **Neto (`precio / 1.19`)** para presupuestos de obra, licitaciones y órdenes de compra B2B.
+3. **Agregación regional:** para cada par *(material, región)* se reporta el piso verificado (`precio_minimo`), promedio regional (`precio_promedio`), techo observado (`precio_maximo`), referencia retail promedio, número de ofertas verificadas y tasa de quiebre de stock (`stockout_rate_pct`).
+
+### Diccionario de columnas (`data/latest.csv`)
+
+| Columna | Tipo | Descripción |
+| :--- | :--- | :--- |
+| `periodo` | `YYYY-MM` | Mes de corte de la edición del índice. |
+| `fecha_corte` | `YYYY-MM-DD` | Fecha exacta del último registro consolidado en la región. |
+| `categoria` | `string` | Familia constructiva (Cementos, Fierros, Tabiquería, Maderas, etc.). |
+| `material_clave` | `string` | Identificador técnico normalizado del commodity. |
+| `material` | `string` | Nombre comercial y especificación estándar del material. |
+| `region` | `string` | Región de Chile (`16` regiones). |
+| `precio_minimo_clp_iva` | `integer` | Precio mínimo regional observado en CLP con 19% IVA incluido. |
+| `precio_promedio_clp_iva` | `integer` | Precio promedio regional observado en CLP con 19% IVA incluido. |
+| `precio_maximo_clp_iva` | `integer` | Precio máximo regional observado en CLP con 19% IVA incluido. |
+| `precio_ref_retail_clp_iva` | `integer` | Precio de referencia promedio en retail tradicional (CLP con IVA; `0` si no aplica). |
+| `precio_minimo_clp_neto` | `integer` | Equivalente Neto (`round(precio_minimo_clp_iva / 1.19)`) en CLP. |
+| `precio_promedio_clp_neto` | `integer` | Equivalente Neto (`round(precio_promedio_clp_iva / 1.19)`) en CLP. |
+| `ofertas_verificadas` | `integer` | Cantidad de ofertas activas consideradas en la región. |
+| `tasa_quiebre_stock_pct` | `float` | Porcentaje de ofertas sin stock al momento de la captura (`%`). |
+| `url_ficha_oficial` | `url` | Ficha nacional canónica actualizada diariamente en `marketradar.cl`. |
+
+---
+
+## 4. Cómo Citar este Dataset (CC BY 4.0)
+
+```text
+Market Radar Chile — DPOV Systems SpA (2026). Índice de Precios de Materiales de Construcción en Chile (2026-11). Disponible en: https://marketradar.cl/indice-precios-construccion-chile/
+```
+
+---
+
+## 5. Enlaces Oficiales
+
+- **Plataforma y Buscador:** [https://marketradar.cl/](https://marketradar.cl/)
+- **Índice Mensual Oficial:** [https://marketradar.cl/indice-precios-construccion-chile/](https://marketradar.cl/indice-precios-construccion-chile/)
+- **Directorio Nacional de Precios:** [https://marketradar.cl/precios/](https://marketradar.cl/precios/)
+- **GeoRadar — Ferreterías Locales:** [https://marketradar.cl/ferreterias/](https://marketradar.cl/ferreterias/)
+- **Ficha Institucional:** [https://marketradar.cl/que-es-market-radar-chile/](https://marketradar.cl/que-es-market-radar-chile/)
+- **Empresa Desarrolladora:** [DPOV Systems SpA](https://dpovsystems.com/) (`contacto@dpovsystems.com`)
+- **Canales Oficiales:** [LinkedIn](https://www.linkedin.com/company/dpov-systems-spa/) · [YouTube](https://www.youtube.com/@marketradarchile) · [TikTok](https://www.tiktok.com/@marketradarchile) · [Facebook](https://www.facebook.com/profile.php?id=61596866904320)

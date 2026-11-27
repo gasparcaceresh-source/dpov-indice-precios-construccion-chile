@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Índice de Precios de Materiales de Construcción en Chile — Market Radar Chile"
+message: "Si utilizas este dataset en informes, estudios o aplicaciones, cita a Market Radar Chile (DPOV Systems SpA)."
+type: dataset
+authors:
+  - name: "DPOV Systems SpA"
+    website: "https://dpovsystems.com/"
+    email: "contacto@dpovsystems.com"
+    city: "Santiago"
+    country: "CL"
+repository-code: "https://github.com/gasparcaceresh-source/dpov-indice-precios-construccion-chile"
+url: "https://marketradar.cl/indice-precios-construccion-chile/"
+license: "CC-BY-4.0"
+version: "2026-11"
+date-released: "2026-11-22"
+keywords:
+  - construction-materials
+  - chile
+  - price-index
+  - contech
+  - market-radar
+  - building-materials
