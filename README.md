@@ -82,7 +82,15 @@ Valores agregados en **CLP** a partir de las `320` filas regionales de [`data/la
 
 ---
 
-## 4. Cómo Citar este Dataset (CC BY 4.0)
+## 4. Estudios Especiales de Mercado (Datos Abiertos)
+
+| Fecha | Estudio | Cobertura | Acceso Directo |
+| :---: | :--- | :--- | :--- |
+| `2026-11` | **Mercado Ferretero y Compras Públicas de Construcción en Chile (2023–2026)** | 36 meses ChileCompra (`44.085` prov.), `4.339` ferreterías en 16 regiones, brecha digital y auditoría regional `P25/P50/P75` en Neto (`6` gráficos + `8` CSVs) | [Leer estudio completo](./estudios/2026-11-mercado-ferretero-y-compras-publicas-chile/) |
+
+---
+
+## 5. Cómo Citar este Dataset (CC BY 4.0)
 
 ```text
 Market Radar Chile — DPOV Systems SpA (2026). Índice de Precios de Materiales de Construcción en Chile (2026-11). Disponible en: https://marketradar.cl/indice-precios-construccion-chile/
@@ -90,7 +98,7 @@ Market Radar Chile — DPOV Systems SpA (2026). Índice de Precios de Materiales
 
 ---
 
-## 5. Enlaces Oficiales
+## 6. Enlaces Oficiales
 
 - **Plataforma y Buscador:** [https://marketradar.cl/](https://marketradar.cl/)
 - **Índice Mensual Oficial:** [https://marketradar.cl/indice-precios-construccion-chile/](https://marketradar.cl/indice-precios-construccion-chile/)

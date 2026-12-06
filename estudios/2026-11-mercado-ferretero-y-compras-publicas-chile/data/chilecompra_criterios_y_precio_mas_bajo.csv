@@ -1,0 +1,21 @@
+﻿canal,corte,criterio_agrupado,n_procesos_evaluables,n_ganador_menor_precio,pct_ganador_menor_precio,pct_participacion_criterio,monto_adjudicado_bruto_clp,nota
+COMPRA_AGIL_COT,ALL_COT,TOTAL_EVALUABLE,16066,11806,73.48,100.0,22048711528.0,raw_lines=504390; non_hw_lines_excl_in_hw_cut=109337
+COMPRA_AGIL_COT,ALL_COT,El proveedor cotizó todos los productos y su precio total fue el más bajo.,12622,11775,93.29,78.56,16182190383.0,Compra Ágil MontoTotal (Bruto c/IVA)
+COMPRA_AGIL_COT,ALL_COT,Los productos o servicios cotizados cumplen de mejor manera con los requisitos técnicos solicitados.,2257,16,0.71,14.05,3609582002.0,Compra Ágil MontoTotal (Bruto c/IVA)
+COMPRA_AGIL_COT,ALL_COT,Otro,970,10,1.03,6.04,1924983448.0,Compra Ágil MontoTotal (Bruto c/IVA)
+COMPRA_AGIL_COT,ALL_COT,"Plazos de entrega, el proveedor ofreció el plazo de entrega más conveniente.",217,5,2.3,1.35,331955695.0,Compra Ágil MontoTotal (Bruto c/IVA)
+COMPRA_AGIL_COT,HARDWARE_COT,TOTAL_EVALUABLE,10103,7559,74.82,100.0,13337770675.0,raw_lines=504390; non_hw_lines_excl_in_hw_cut=109337
+COMPRA_AGIL_COT,HARDWARE_COT,El proveedor cotizó todos los productos y su precio total fue el más bajo.,8109,7538,92.96,80.26,10159201699.0,Compra Ágil MontoTotal (Bruto c/IVA)
+COMPRA_AGIL_COT,HARDWARE_COT,Los productos o servicios cotizados cumplen de mejor manera con los requisitos técnicos solicitados.,1316,11,0.84,13.03,2012723215.0,Compra Ágil MontoTotal (Bruto c/IVA)
+COMPRA_AGIL_COT,HARDWARE_COT,Otro,535,6,1.12,5.3,978204017.0,Compra Ágil MontoTotal (Bruto c/IVA)
+COMPRA_AGIL_COT,HARDWARE_COT,"Plazos de entrega, el proveedor ofreció el plazo de entrega más conveniente.",143,4,2.8,1.42,187641744.0,Compra Ágil MontoTotal (Bruto c/IVA)
+LICITACIONES_LIC,ALL_LIC,TOTAL_EVALUABLE,5525,2543,46.03,100.0,,raw_rows=66425; non_hw_excl=11086; con_pesos_pct=38
+LICITACIONES_LIC,ALL_LIC,PRECIO_Y_TECNICO_PLAZO,4974,2257,45.38,90.03,,Homogéneo en UnidadMedida y Cantidad Ofertada (CLP)
+LICITACIONES_LIC,ALL_LIC,SIN_CRITERIO_NA,522,274,52.49,9.45,,Homogéneo en UnidadMedida y Cantidad Ofertada (CLP)
+LICITACIONES_LIC,ALL_LIC,SOLO_PRECIO,16,7,43.75,0.29,,Homogéneo en UnidadMedida y Cantidad Ofertada (CLP)
+LICITACIONES_LIC,ALL_LIC,OTROS_SIN_PRECIO_EXPLICITO,13,5,38.46,0.24,,Homogéneo en UnidadMedida y Cantidad Ofertada (CLP)
+LICITACIONES_LIC,HARDWARE_LIC,TOTAL_EVALUABLE,3408,1519,44.57,100.0,,raw_rows=66425; non_hw_excl=11086; con_pesos_pct=27
+LICITACIONES_LIC,HARDWARE_LIC,PRECIO_Y_TECNICO_PLAZO,3186,1401,43.97,93.49,,Homogéneo en UnidadMedida y Cantidad Ofertada (CLP)
+LICITACIONES_LIC,HARDWARE_LIC,SIN_CRITERIO_NA,212,116,54.72,6.22,,Homogéneo en UnidadMedida y Cantidad Ofertada (CLP)
+LICITACIONES_LIC,HARDWARE_LIC,OTROS_SIN_PRECIO_EXPLICITO,5,1,20.0,0.15,,Homogéneo en UnidadMedida y Cantidad Ofertada (CLP)
+LICITACIONES_LIC,HARDWARE_LIC,SOLO_PRECIO,5,1,20.0,0.15,,Homogéneo en UnidadMedida y Cantidad Ofertada (CLP)

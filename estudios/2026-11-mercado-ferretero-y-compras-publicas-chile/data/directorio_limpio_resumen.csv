@@ -1,0 +1,27 @@
+﻿nivel_agregacion,region_o_grupo,macrozona_estudio_4,macrozona_regions_ts,tiendas_crudo,filas_sin_tilde_recuperadas,tiendas_dedup_exacto,tiendas_dedup_norm,tiendas_dedup_smart,ruido_no_ferretero_crudo,ruido_no_ferretero_smart,tiendas_smart_ferretero,url_sin_url_crudo,url_solo_rrss_crudo,url_directorio_gratuito_crudo,url_web_propia_crudo,url_sin_url_smart,url_solo_rrss_smart,url_directorio_gratuito_smart,url_web_propia_smart,pct_sin_url_crudo,pct_web_propia_crudo,pct_sin_web_efectiva_smart,estado_sin_sitio_web_crudo,estado_ecommerce_crudo,estado_cadena_crudo,con_telefono_crudo,pct_con_telefono_crudo,con_telefono_smart,pct_con_telefono_smart,comunas_cubiertas,rating_promedio,total_resenas
+region,Arica y Parinacota,Norte_Minero,NORTE_GRANDE,37,0,37,37,37,2,2,35,23,2,0,12,23,2,0,12,62.16,32.43,67.57,21,10,6,20,54.05,20,54.05,3,4.213,7314
+region,Tarapacá,Norte_Minero,NORTE_GRANDE,85,5,82,82,83,0,0,83,57,3,2,23,57,3,2,21,67.06,27.06,74.7,54,15,16,51,60.0,51,61.45,4,4.304,9056
+region,Antofagasta,Norte_Minero,NORTE_GRANDE,134,0,129,128,129,0,0,129,83,4,0,47,83,4,0,42,61.94,35.07,67.44,68,35,31,71,52.99,71,55.04,6,4.295,24655
+region,Atacama,Norte_Minero,NORTE_CHICO,85,0,85,85,85,0,0,85,66,3,2,14,66,3,2,14,77.65,16.47,83.53,66,7,12,55,64.71,55,64.71,6,4.21,8838
+region,Coquimbo,Norte_Minero,NORTE_CHICO,148,0,145,145,148,0,0,148,100,4,1,43,100,4,1,43,67.57,29.05,70.95,95,33,20,92,62.16,92,62.16,9,4.315,30117
+region,Valparaíso,Centro_Sur_Agro,CENTRO,480,44,464,458,467,2,1,466,293,24,4,159,293,24,4,146,61.04,33.12,68.74,284,151,45,249,51.88,249,53.32,30,4.391,75479
+region,Metropolitana,RM,CENTRO,1638,0,1583,1575,1616,2,2,1614,966,33,9,630,964,33,9,610,58.97,38.46,62.25,662,804,172,626,38.22,625,38.68,55,4.28,384597
+region,O’Higgins,Centro_Sur_Agro,CENTRO,253,11,246,244,248,0,0,248,173,17,1,62,173,17,1,57,68.38,24.51,77.02,179,55,19,155,61.26,155,62.5,18,4.396,32121
+region,Maule,Centro_Sur_Agro,CENTRO,285,0,277,273,280,2,2,278,178,33,0,74,178,33,0,69,62.46,25.96,75.36,198,62,25,169,59.3,169,60.36,17,4.467,35256
+region,Ñuble,Centro_Sur_Agro,SUR,138,6,135,134,135,0,0,135,91,13,1,33,91,13,1,30,65.94,23.91,77.78,99,27,12,87,63.04,87,64.44,11,4.31,17319
+region,Biobío,Centro_Sur_Agro,SUR,390,24,382,381,385,0,0,385,268,23,1,98,268,23,1,93,68.72,25.13,75.84,280,79,31,230,58.97,230,59.74,22,4.399,46909
+region,La Araucanía,Centro_Sur_Agro,SUR,241,11,235,233,237,0,0,237,158,16,5,62,158,16,5,58,65.56,25.73,75.53,165,56,20,129,53.53,129,54.43,17,4.492,35747
+region,Los Ríos,Centro_Sur_Agro,SUR,118,8,114,113,114,0,0,114,83,8,1,26,83,8,1,22,70.34,22.03,80.7,85,25,8,62,52.54,62,54.39,8,4.421,8763
+region,Los Lagos,Centro_Sur_Agro,SUR,258,0,245,245,251,0,0,251,161,16,4,77,161,16,4,70,62.4,29.84,72.11,161,66,31,148,57.36,148,58.96,15,4.384,36237
+region,Aysén,Zonas_Extremas,AUSTRAL,69,1,68,68,69,0,0,69,49,7,0,13,49,7,0,13,71.01,18.84,81.16,56,9,4,46,66.67,46,66.67,7,4.329,4995
+region,Magallanes,Zonas_Extremas,AUSTRAL,55,0,54,54,55,0,0,55,28,7,0,20,28,7,0,20,50.91,36.36,63.64,32,18,5,29,52.73,29,52.73,4,4.45,4825
+macrozona_estudio_4,RM,RM,MIXTO,1638,0,1583,1575,1616,2,2,1614,966,33,9,630,964,33,9,610,58.97,38.46,62.25,662,804,172,626,38.22,625,38.68,55,4.28,384597
+macrozona_estudio_4,Norte_Minero,Norte_Minero,MIXTO,489,5,478,477,482,2,2,480,329,16,5,139,329,16,5,132,67.28,28.43,72.61,304,100,85,289,59.1,289,59.96,28,4.281,79980
+macrozona_estudio_4,Centro_Sur_Agro,Centro_Sur_Agro,MIXTO,2163,104,2098,2081,2117,4,3,2114,1405,150,17,591,1405,150,17,545,64.96,27.32,74.26,1451,521,191,1229,56.82,1229,58.05,138,4.41,287831
+macrozona_estudio_4,Zonas_Extremas,Zonas_Extremas,MIXTO,124,1,122,122,124,0,0,124,77,14,0,33,77,14,0,33,62.1,26.61,73.39,88,27,9,75,60.48,75,60.48,11,4.378,9820
+macrozona_regions_ts,NORTE_GRANDE,MIXTO,NORTE_GRANDE,256,5,248,247,249,2,2,247,163,9,2,82,163,9,2,75,63.67,32.03,69.88,143,60,53,142,55.47,142,57.03,13,4.286,41025
+macrozona_regions_ts,NORTE_CHICO,MIXTO,NORTE_CHICO,233,0,230,230,233,0,0,233,166,7,3,57,166,7,3,57,71.24,24.46,75.54,161,40,32,147,63.09,147,63.09,15,4.276,38955
+macrozona_regions_ts,CENTRO,MIXTO,CENTRO,2656,55,2570,2550,2611,6,5,2606,1610,107,14,925,1608,107,14,882,60.62,34.83,66.22,1323,1072,261,1199,45.14,1198,45.88,115,4.341,527453
+macrozona_regions_ts,SUR,MIXTO,SUR,1145,49,1111,1106,1122,0,0,1122,761,76,12,296,761,76,12,273,66.46,25.85,75.67,790,253,102,656,57.29,656,58.47,73,4.406,144975
+macrozona_regions_ts,AUSTRAL,MIXTO,AUSTRAL,124,1,122,122,124,0,0,124,77,14,0,33,77,14,0,33,62.1,26.61,73.39,88,27,9,75,60.48,75,60.48,11,4.378,9820
+nacional,NACIONAL,NACIONAL,NACIONAL,4414,110,4281,4255,4339,8,7,4332,2777,213,31,1393,2775,213,31,1320,62.91,31.56,69.58,2505,1452,457,2219,50.27,2218,51.12,227,4.354,762228
