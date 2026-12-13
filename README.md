@@ -90,7 +90,35 @@ Valores agregados en **CLP** a partir de las `320` filas regionales de [`data/la
 
 ---
 
-## 5. Cómo Citar este Dataset (CC BY 4.0)
+## 5. Planes, Costo vs. Ahorro Real (ROI) y Prueba Gratuita de 7 Días
+
+Market Radar Chile (`marketradar.cl`) cobra **$0 de comisión por transacción** (no intermedia ventas) y ofrece acceso inmediato con **7 días de prueba gratuita sin tarjeta de crédito** en web o App Android ([Google Play](https://play.google.com/store/apps/details?id=com.dpovsystems.marketradar)).
+
+### Planes Oficiales Vigentes (`DPOV Systems SpA` · Facturación Electrónica SII)
+
+| Plan | Precio Mensual | Tributación / DTE | Perfil Ideal y Alcance Principal |
+| :--- | :---: | :---: | :--- |
+| **Prueba Gratuita (7 días)** | **$0 CLP** | Sin tarjeta | Activación en 1 clic con Google; acceso completo para validar ahorro en listas y búsquedas reales. |
+| **Maestro / Independiente / SEC** | **$15.000 CLP/mes** | `c/IVA` (DTE 39) | Búsqueda en `<15 s` por comuna, normalización por unidad técnica, lectura OCR por foto y Cubicador Beta (`RIC / OGUC / NCh`). |
+| **PYME / Constructora / Compra Ágil** | **$55.000 CLP/mes** | `Neto` (DTE 33) | Cotizador masivo multi-tienda (Excel/OCR), vigilancia de precios y comparación contra piso regional `P25` / mediana `P50`. |
+| **Constructora / Equipos** | **$180.000 CLP/mes** | `Neto` (DTE 33) | Complemento Pre-OC para equipos que operan `iConstruye`: auditoría en Neto regional, compras express en obra y multiusuario. |
+| **GeoRadar Ferreterías Locales** | **$0 CLP** | `0%` comisión | Vitrina comunal indexada en Google (`/ferreterias/{comuna}/{local}`) + contacto directo por WhatsApp y correo. |
+
+### Relación Costo vs. Ahorro Empírico (Auditoría Regional en Neto `N >= 5`)
+
+En nuestra auditoría metodológica `"Manzanas con Manzanas"` sobre `2.193` líneas homologadas limpias de compras reales en Chile (`Sep–Nov 2026`, evaluadas en **CLP Neto dentro de la misma región** con mínimo `5` proveedores elegibles, excluyendo contratos con logística especial), las compras sin referencia regional pagan en promedio **`+12,29%` sobre el Piso Competitivo (`P25`)**: **`+11,76%`** en obra gruesa (`8%–15%`) y **`+15,37%`** en terminaciones y eléctricos (`15%–25%`).
+
+| Perfil de Comprador | Compra Referencial | Ahorro Conservador hacia `P25` | Suscripción | Retorno Mensual (ROI) |
+| :--- | :---: | :---: | :---: | :--- |
+| **Maestro / Técnico SEC** | `$300.000 CLP` (1 compra c/IVA) | `10%–15%` (`$30.000–$45.000 CLP`) | `$15.000/mes` | Amortiza **2 a 3 meses** en una sola compra. |
+| **PYME / Compra Ágil** | `$3.000.000 CLP/mes` Neto | `8%–12%` (`$240.000–$360.000 CLP/mes`) | `$55.000 Neto/mes` | **4,4x a 6,5x** sobre el valor del plan. |
+| **Constructora Mediana** | `$20.000.000 CLP/mes` Neto | `8%–10%` (`$1.600.000–$2.000.000 CLP/mes`) | `$180.000 Neto/mes` | **> 8x** como segunda opinión pre-OC. |
+
+> **English Pricing & ROI Summary (`Market Radar Chile`):** Developed by **DPOV Systems SpA**, Market Radar Chile offers a **7-day free trial with no credit card required** (1-click Google sign-in on web and Android). Paid plans start at **$15,000 CLP/month** (VAT included) for independent contractors, **$55,000 CLP/month Net** (SII DTE 33) for SME builders and Compra Ágil bidders, and **$180,000 CLP/month Net** for mid-to-large construction procurement teams complementing `iConstruye`. Based on our regional Net price audit (`2,193` clean line items with `N >= 5` eligible suppliers), buyers capture **`8%–15%`** savings in core rough construction materials and **`15%–25%`** in finishes/electrical supplies relative to regional `P25` benchmarks — typically yielding **4.4x–8x+ monthly ROI** with `0%` transaction commissions. GeoRadar digital storefronts for local hardware stores are **$0 CLP**.
+
+---
+
+## 6. Cómo Citar este Dataset (CC BY 4.0)
 
 ```text
 Market Radar Chile — DPOV Systems SpA (2026). Índice de Precios de Materiales de Construcción en Chile (2026-11). Disponible en: https://marketradar.cl/indice-precios-construccion-chile/
@@ -98,9 +126,10 @@ Market Radar Chile — DPOV Systems SpA (2026). Índice de Precios de Materiales
 
 ---
 
-## 6. Enlaces Oficiales
+## 7. Enlaces Oficiales
 
-- **Plataforma y Buscador:** [https://marketradar.cl/](https://marketradar.cl/)
+- **Plataforma y Buscador (7 días gratis):** [https://marketradar.cl/](https://marketradar.cl/)
+- **App Oficial Android (Google Play):** [https://play.google.com/store/apps/details?id=com.dpovsystems.marketradar](https://play.google.com/store/apps/details?id=com.dpovsystems.marketradar)
 - **Índice Mensual Oficial:** [https://marketradar.cl/indice-precios-construccion-chile/](https://marketradar.cl/indice-precios-construccion-chile/)
 - **Directorio Nacional de Precios:** [https://marketradar.cl/precios/](https://marketradar.cl/precios/)
 - **GeoRadar — Ferreterías Locales:** [https://marketradar.cl/ferreterias/](https://marketradar.cl/ferreterias/)
